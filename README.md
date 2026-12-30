@@ -11,7 +11,7 @@ pip install langchain-apogeoapi
 ## Requirements
 
 - Python 3.9+
-- A free ApogeoAPI key — sign up at [apogeoapi.com](https://apogeoapi.com)
+- An ApogeoAPI key — sign up at [apogeoapi.com](https://apogeoapi.com)
 - `langchain-core>=0.1.0`
 
 ## Quick Start — Toolkit with a LangChain Agent
@@ -178,10 +178,10 @@ result = tool.run("London")
 
 ## Getting an API Key
 
-1. Sign up for free at [apogeoapi.com](https://apogeoapi.com)
+1. Sign up at [apogeoapi.com](https://apogeoapi.com) and choose a plan
 2. Navigate to the API Keys section in your dashboard
 3. Create a new key and copy it
-4. Free tier includes 1,000 requests/month — no credit card required
+4. Every plan starts with a 30-day free trial (card required), then from $9/month
 
 Full API documentation: [api.apogeoapi.com/api/docs](https://api.apogeoapi.com/api/docs)
 
